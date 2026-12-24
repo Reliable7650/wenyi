@@ -1,5 +1,7 @@
 # 文译
 
+[![Fork contact on X · @Womanhood1877](https://img.shields.io/badge/Fork%20contact-%40Womanhood1877-18181B?style=flat-square&logo=x&logoColor=white&labelColor=27272A)](https://x.com/Womanhood1877)
+
 专注于将多语言 EPUB、FB2 或 TXT 小说翻译成中文，并尽量保留 EPUB 原排版、图片、目录和跳转。
 
 项目的日常入口只有一个命令：`translate`。它会完成预扫、分析、翻译、可选润色、章末审校、标点规范化和 EPUB 导出；中断后可以继续跑。
